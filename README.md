@@ -14,11 +14,9 @@ A secret-script encoder and decoder built around a 26-symbol alphabet designed b
 - **Save** the encoded text as a PDF
 - Runs in the browser, with no server; your text is not uploaded
 
-## The original handwritten alphabet
+## Original handwritten page
 
-I designed these symbols on paper first. This is the original page.
-
-<img src="docs/handwritten.jpg" alt="Handwritten alphabet page" width="420">
+I first designed this alphabet by hand on paper. See the [original handwritten page](original/handwritten-alphabet.jpg).
 
 ## The alphabet
 
