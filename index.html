@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Convert normal text into a personal 26-symbol alphabet, inside your browser.">
+<title>Gupt Lipi — Secret Script Encoder and Decoder</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header"><div class="container header-inner">
+<a class="brand" href="#top"><span class="brand-logo" aria-hidden="true">G</span><span>Gupt Lipi</span></a>
+<nav class="main-nav" id="main-nav" aria-label="Primary navigation"><a href="#converter">Encode &amp; decode</a><a href="#capabilities">Features</a><a href="#pipeline">How it works</a><a href="#alphabet">Alphabet</a><a href="#stack">Stack</a></nav>
+<div class="header-actions"><a class="nav-gh" href="https://github.com/tarun-tripathi/gupt-lipi" target="_blank" rel="noreferrer">GitHub</a><a class="btn btn-primary btn-sm" href="#converter">Try it</a>
+<button class="menu-toggle" type="button" aria-label="Toggle navigation" aria-expanded="false" aria-controls="main-nav"><span></span><span></span></button></div>
+</div></header>
+<main id="top">
+<section class="hero container"><div class="hero-copy">
+<h1>Your words, in a secret script.</h1>
+<p class="hero-lead">Gupt Lipi turns text, PDFs and Word files into a hand-designed 26-symbol alphabet, and helps you decode it back.</p>
+<div class="hero-actions"><a class="btn btn-primary" href="#converter">Start encoding</a><a class="btn btn-secondary" href="#alphabet">See the alphabet</a></div>
+<p class="hero-meta">An alphabet designed by Tarun Tripathi</p></div>
+<div class="preview-frame" id="converter">
+<div class="preview-chrome"><div class="window-dots" aria-hidden="true"><span></span><span></span><span></span></div><div class="preview-url">gupt-lipi</div><div class="preview-status"><span class="dot-ok"></span> Ready</div></div>
+<div class="app-body">
+<div class="preview-tabs" role="tablist"><button class="preview-tab is-active" type="button" role="tab" aria-selected="true" data-panel="encode">Encode</button><button class="preview-tab" type="button" role="tab" aria-selected="false" data-panel="decode">Decode</button></div>
+<div id="encode" role="tabpanel">
+<textarea id="in" placeholder="Type or paste your text here..." aria-label="Normal text"></textarea>
+<div class="bar">
+<label>Open file <input type="file" id="file" accept=".txt,.md,.pdf,.docx"></label>
+<label>Size <input type="range" id="size" min="14" max="48" value="26"></label>
+<button class="btn btn-secondary btn-sm push" id="clear" type="button">Clear</button>
+<button class="btn btn-primary btn-sm" id="print" type="button">Save as PDF</button>
+</div>
+<div id="status" role="status"></div>
+<div id="out" aria-label="Converted symbols"></div>
+</div>
+<div id="decode" role="tabpanel" hidden>
+<div id="keys" aria-label="Symbol keypad"></div>
+<div class="bar"><button class="btn btn-secondary btn-sm" id="space" type="button">Space</button><button class="btn btn-secondary btn-sm" id="newline" type="button">New line</button><button class="btn btn-secondary btn-sm" id="back" type="button">⌫ Delete</button><button class="btn btn-secondary btn-sm" id="wipe" type="button">Clear</button><button class="btn btn-primary btn-sm push" id="copy" type="button">Copy text</button></div>
+<textarea id="decoded" placeholder="Decoded text appears here. You can also type numbers and punctuation." aria-label="Decoded text"></textarea>
+<div id="copied" role="status"></div>
+</div>
+</div></div>
+</section>
+<section class="spec-strip"><div class="container spec-grid">
+<div class="spec-item"><span class="spec-val mono">26</span><span class="spec-key">Custom symbols</span></div><div class="spec-item"><span class="spec-val mono">03</span><span class="spec-key">File types</span></div><div class="spec-item"><span class="spec-val mono">0</span><span class="spec-key">Servers needed</span></div><div class="spec-item"><span class="spec-val mono">SVG</span><span class="spec-key">Sharp at any size</span></div>
+</div></section>
+<section class="section container" id="capabilities"><div class="section-head"><span class="eyebrow">Capabilities</span><h2>Encode, open, decode.</h2><p>Write in the secret script, then read it back.</p></div><div class="card-grid three-col"><article class="card"><h3>Type or paste</h3><p>Your symbols appear as you type. Capital and small letters share one symbol.</p><div class="card-foot mono">Live · 26 letters</div></article><article class="card"><h3>Open a file</h3><p>Read the text from PDF, Word or plain text files. Scanned pages are not supported yet.</p><div class="card-foot mono">.pdf · .docx · .txt</div></article><article class="card"><h3>Decode</h3><p>Tap the symbols you see on a note to get the normal text back.</p><div class="card-foot mono">Symbol keypad · Copy</div></article></div></section>
+<section class="section section-alt" id="pipeline"><div class="container"><div class="section-head"><span class="eyebrow">How it works</span><h2>From plain text to symbols.</h2><p>Everything happens on your own device.</p></div><ol class="pipeline-grid"><li class="pipe-step"><span class="pipe-num mono">01</span><h3>Input</h3><p>Type text or choose a file.</p></li><li class="pipe-step"><span class="pipe-num mono">02</span><h3>Read</h3><p>The browser extracts the text.</p></li><li class="pipe-step"><span class="pipe-num mono">03</span><h3>Split</h3><p>Text is broken into lines and words.</p></li><li class="pipe-step"><span class="pipe-num mono">04</span><h3>Map</h3><p>Each letter A to Z gets its symbol.</p></li><li class="pipe-step"><span class="pipe-num mono">05</span><h3>Draw</h3><p>Symbols are drawn as SVG shapes.</p></li><li class="pipe-step pipe-step-accent"><span class="pipe-num mono">06</span><h3>Save</h3><p>Print the result to PDF.</p></li></ol>
+<div class="callout"><strong>Privacy note:</strong><span>This is a simple letter swap, not encryption. Do not rely on it for passwords or sensitive information.</span></div></div></section>
+<section class="section container" id="alphabet"><div class="section-head"><span class="eyebrow">Alphabet</span><h2>All 26 symbols.</h2><p>Numbers and punctuation stay as they are.</p></div><div id="chart"></div></section>
+<section class="section section-alt" id="stack"><div class="container split-layout"><div class="section-head"><span class="eyebrow">Stack</span><h2>Simple and static.</h2><p>Plain static files, with two file-reading libraries loaded only when needed.</p></div><div class="stack-table"><div class="stack-row"><div class="stack-cat">Page</div><div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div></div><div class="stack-row"><div class="stack-cat">Symbols</div><div class="tags"><span>Inline SVG</span></div></div><div class="stack-row"><div class="stack-cat">File reading</div><div class="tags"><span>PDF.js</span><span>Mammoth.js</span></div></div><div class="stack-row"><div class="stack-cat">Hosting</div><div class="tags"><span>GitHub Pages</span></div></div></div></div></section>
+<section class="section container"><div class="cta-box"><h2>Try it with your own words.</h2><p>Type a note or open a file and see it in your script.</p><div class="hero-actions"><a class="btn btn-primary" href="#converter">Open Gupt Lipi</a></div></div></section>
+</main>
+<footer class="site-footer"><div class="container footer-inner">
+<div class="footer-brand"><span class="brand-logo sm" aria-hidden="true">G</span><span>Gupt Lipi</span></div>
+<div class="footer-links"><a href="https://github.com/tarun-tripathi/gupt-lipi" target="_blank" rel="noreferrer">GitHub</a><a href="https://tarun-tripathi.github.io/" target="_blank" rel="noreferrer">Portfolio</a><span class="footer-copy">© 2026 Tarun Tripathi</span></div>
+</div></footer>
+<script src="symbols.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
