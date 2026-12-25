@@ -1037,3 +1037,5 @@ textarea{width:100%;min-height:130px;padding:12px;font:15px var(--sans);color:va
 .key{justify-content:center;height:50px;background:var(--surface);border:1px solid var(--border-strong);border-radius:8px;color:var(--ink);cursor:pointer}
 .key:hover{background:var(--accent-soft);border-color:var(--accent-border)}
 .preview-tabs{margin-bottom:14px}
+
+.notebook{display:block;width:100%;max-width:460px;height:auto;margin-inline:auto;border:1px solid var(--border);border-radius:var(--radius);box-shadow:var(--shadow-md)}
